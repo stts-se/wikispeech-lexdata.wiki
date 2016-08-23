@@ -1,4 +1,4 @@
-Initial setup for lexicon resources (should only be done once)
+Initial setup for lexicon resources based on publicly available resources (setup should only be done once)
 
 # CMU dict
 US English lexicon downloaded 2016-08-23
