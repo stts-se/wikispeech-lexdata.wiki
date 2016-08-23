@@ -1,4 +1,6 @@
-Initial setup for lexicon resources based on publicly available resources (setup should only be done once)
+Steps taken to generate lexicon resources in this repository.
+
+All lexicon resources here are based on publicly available resources.
 
 # CMU dict
 US English lexicon downloaded 2016-08-23
