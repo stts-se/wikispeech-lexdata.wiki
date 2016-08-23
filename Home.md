@@ -1,0 +1,43 @@
+Initial setup for lexicon resources (should only be done once)
+
+# CMU dict
+US English lexicon downloaded 2016-08-23
+
+http://www.speech.cs.cmu.edu/cgi-bin/cmudict
+
+ 1. Downloaded lexicon file `cmudict-0.7b`
+ 2. Converted `cmudict-0.7b` to `cmudict-0.7b.utf8` using the following command (or similar):
+    
+    `$ iconv -f LATIN1 -t UTF-8 cmudict-0.7b > cmudict-0.7b.utf8`
+
+ 3. Converted file to Wikispeech format using `go` package `pronlex/convertCMU2WS`:
+
+    `$ go run convertCMU2WS.go cmudict-0.7b.utf8 > cmudict-0.7b-ws.utf8`
+
+ 4. Uploaded `cmudict-0.7b-ws.utf8` to git: `lexdata/en-us/cmudict/`
+
+
+# NST Swedish
+NST Swedish pronunciation lexicon downloaded 2016-08-23
+
+http://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-22&lang=nb
+
+ 1. Downloaded file: http://www.nb.no/sbfil/leksikalske_databaser/leksikon/sv.leksikon.tar.gz
+
+ 2. Unpacked file:
+
+  `tar xzvf sv.leksikon.tar.gz`
+
+ 3. Converted `swe030224NST.pron` to `swe030224NST.pron.utf8` using the following command (or similar):
+    
+    `$ cd 'NST svensk leksikon/swe030224NST.pron'`
+
+    `$ iconv -f LATIN1 -t UTF-8 swe030224NST.pron > swe030224NST.pron.utf8`
+
+ 4. Converted file to Wikispeech format using `go` package `pronlex/convert_sv_se_NST2WS`:
+
+    `$ go run convert_sv_se_NST2WS.go swe030224NST.pron.utf8 ../symbolset/static/sv-se_nst2ws-sampa_maptable.csv > swe030224NST.pron-ws.utf8`
+
+    (unparsable lines will be printed to stderr and discarded)
+
+ 5. Uploaded `swe030224NST.pron-ws.utf8` to git: `lexdata/sv-se/nst`
