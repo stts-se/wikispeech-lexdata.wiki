@@ -38,7 +38,7 @@ http://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-22&lang=nb
 
  4. Converted file to Wikispeech format using `go` package `pronlex/convert_sv_se_NST2WS`:
 
-    `$ go run convert_sv_se_NST2WS.go swe030224NST.pron.utf8 ../symbolset/static/sv-se_nst2ws-sampa_maptable.csv > swe030224NST.pron-ws.utf8`
+    `$ go run convert_sv_se_NST2WS.go swe030224NST.pron.utf8 sv-se_nst-xsampa.csv sv-se_ws-sampa.csv > swe030224NST.pron-ws.utf8`
 
     (unparsable lines will be printed to stderr and discarded)
 
