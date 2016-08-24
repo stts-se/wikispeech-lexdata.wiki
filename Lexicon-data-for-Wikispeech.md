@@ -14,7 +14,7 @@ http://www.speech.cs.cmu.edu/cgi-bin/cmudict
 
  3. Converted file to Wikispeech format using `go` package `pronlex/convertCMU2WS`:
 
-    `$ go run convertCMU2WS.go cmudict-0.7b.utf8 > cmudict-0.7b-ws.utf8`
+    `$ go run convertCMU2WS.go cmudict-0.7b.utf8 en-us_cmu.csv en-us_sampa_mary.csv  > cmudict-0.7b-ws.utf8`
 
  4. Uploaded `cmudict-0.7b-ws.utf8` to git: `lexdata/en-us/cmudict/`
 
