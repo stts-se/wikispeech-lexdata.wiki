@@ -30,11 +30,11 @@ http://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-22&lang=nb
 
  2. Unpacked file:
 
-  `tar xzvf sv.leksikon.tar.gz`
+  `$ tar xzvf sv.leksikon.tar.gz`
 
  3. Converted `swe030224NST.pron` to `swe030224NST.pron.utf8` using the following command (or similar):
     
-    `$ cd 'NST svensk leksikon/swe030224NST.pron'`
+    `$ cd 'NST svensk leksikon/swe030224NST.pron`
 
     `$ iconv -f LATIN1 -t UTF-8 swe030224NST.pron > swe030224NST.pron.utf8`
 
@@ -44,4 +44,30 @@ http://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-22&lang=nb
 
     (unparsable lines will be printed to stderr and discarded)
 
- 5. Uploaded `swe030224NST.pron-ws.utf8` to git: `lexdata/sv-se/nst`
+ 5. Gzipped and uploaded `swe030224NST.pron-ws.utf8.gz` to git: `lexdata/sv-se/nst`
+
+
+## NST Norwegian Bokmål
+NST Norwegian Bokmål pronunciation lexicon downloaded 2016-08-25
+
+http://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-23&lang=nb
+
+ 1. Downloaded file: http://www.nb.no/sbfil/leksikalske_databaser/leksikon/no.leksikon.tar.gz
+
+ 2. Unpacked file:
+
+  `$ tar xzvf no.leksikon.tar.gz`
+
+ 3. Converted `nor030224NST.pron` to `nor030224NST.pron.utf8` using the following command (or similar):
+    
+    `$ cd 'NSTs norske leksikon/nor030224NST.pron/`
+
+    `$ iconv -f LATIN1 -t UTF-8 nor030224NST.pron > nor030224NST.pron.utf8`
+
+ 4. Converted file to Wikispeech format using `go` package `pronlex/convert_nb_no_NST2WS`:
+
+    `$ go run nor030224NST.pron.utf8 nb-no_nst-xsampa.csv nb-no_ws-sampa.csv  >| nor030224NST.pron-ws.utf8`
+
+    (unparsable lines will be printed to stderr and discarded)
+
+ 5. Gzipped and uploaded `nor030224NST.pron-ws.utf8.gz` to git: `lexdata/nb-no/nst`
