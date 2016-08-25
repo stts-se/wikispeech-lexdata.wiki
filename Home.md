@@ -1,3 +1,5 @@
+= Lexicon data for Wikispeech
+
 Steps taken to generate lexicon resources in this repository.
 
 All lexicon resources here are based on publicly available resources.
