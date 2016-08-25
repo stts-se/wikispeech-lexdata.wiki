@@ -1,4 +1,4 @@
-= Lexicon data for Wikispeech
+# Lexicon data for Wikispeech
 
 Steps taken to generate lexicon resources in this repository.
 
