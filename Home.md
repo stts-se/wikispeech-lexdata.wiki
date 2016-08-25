@@ -4,7 +4,7 @@ Steps taken to generate lexicon resources in this repository.
 
 All lexicon resources here are based on publicly available resources.
 
-# CMU dict
+## CMU dict
 US English lexicon downloaded 2016-08-23
 
 http://www.speech.cs.cmu.edu/cgi-bin/cmudict
@@ -21,7 +21,7 @@ http://www.speech.cs.cmu.edu/cgi-bin/cmudict
  4. Uploaded `cmudict-0.7b-ws.utf8` to git: `lexdata/en-us/cmudict/`
 
 
-# NST Swedish
+## NST Swedish
 NST Swedish pronunciation lexicon downloaded 2016-08-23
 
 http://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-22&lang=nb
