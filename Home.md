@@ -16,7 +16,7 @@ http://www.speech.cs.cmu.edu/cgi-bin/cmudict
 
  3. Converted file to Wikispeech format using `go` package `pronlex/convertCMU2WS`:
 
-    `$ go run convertCMU2WS.go cmudict-0.7b.utf8 en-us_cmu.csv en-us_sampa_mary.csv  > cmudict-0.7b-ws.utf8`
+    `$ go run convertCMU2WS.go cmudict-0.7b.utf8 en-us_cmu.tab en-us_sampa_mary.tab  > cmudict-0.7b-ws.utf8`
 
  4. Uploaded `cmudict-0.7b-ws.utf8` to git: `lexdata/en-us/cmudict/`
 
@@ -40,7 +40,7 @@ http://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-22&lang=nb
 
  4. Converted file to Wikispeech format using `go` package `pronlex/convert_sv_se_NST2WS`:
 
-    `$ go run convert_sv_se_NST2WS.go swe030224NST.pron.utf8 sv-se_nst-xsampa.csv sv-se_ws-sampa.csv > swe030224NST.pron-ws.utf8`
+    `$ go run convert_sv_se_NST2WS.go swe030224NST.pron.utf8 sv-se_nst-xsampa.tab sv-se_ws-sampa.tab > swe030224NST.pron-ws.utf8`
 
     (unparsable lines will be printed to stderr and discarded)
 
@@ -66,7 +66,7 @@ http://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-23&lang=nb
 
  4. Converted file to Wikispeech format using `go` package `pronlex/convert_nb_no_NST2WS`:
 
-    `$ go run nor030224NST.pron.utf8 nb-no_nst-xsampa.csv nb-no_ws-sampa.csv  >| nor030224NST.pron-ws.utf8`
+    `$ go run nor030224NST.pron.utf8 nb-no_nst-xsampa.tab nb-no_ws-sampa.tab  >| nor030224NST.pron-ws.utf8`
 
     (unparsable lines will be printed to stderr and discarded)
 
