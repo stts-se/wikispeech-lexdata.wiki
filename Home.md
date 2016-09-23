@@ -18,7 +18,7 @@ http://www.speech.cs.cmu.edu/cgi-bin/cmudict
 
     `$ go run convertCMU2WS.go cmudict-0.7b.utf8 en-us_cmu.tab en-us_sampa_mary.tab  > cmudict-0.7b-ws.utf8`
 
- 4. Uploaded `cmudict-0.7b-ws.utf8` to git: `lexdata/en-us/cmudict/`
+ 4. Uploaded `cmudict-0.7b-ws.utf8` to git: `lexdata/en-us/cmudict/` 2016-08-23
 
 
 ## NST Swedish
@@ -44,7 +44,7 @@ http://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-22&lang=nb
 
     (unparsable lines will be printed to stderr and discarded)
 
- 5. Gzipped and uploaded `swe030224NST.pron-ws.utf8.gz` to git: `lexdata/sv-se/nst`
+ 5. Gzipped and uploaded `swe030224NST.pron-ws.utf8.gz` to git: `lexdata/sv-se/nst` 2016-09-23
 
 
 ## NST Norwegian Bokmål
@@ -70,4 +70,4 @@ http://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-23&lang=nb
 
     (unparsable lines will be printed to stderr and discarded)
 
- 5. Gzipped and uploaded `nor030224NST.pron-ws.utf8.gz` to git: `lexdata/nb-no/nst`
+ 5. Gzipped and uploaded `nor030224NST.pron-ws.utf8.gz` to git: `lexdata/nb-no/nst` 2016-09-23
