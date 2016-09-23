@@ -5,7 +5,7 @@ Steps taken to generate lexicon resources in this repository.
 All lexicon resources here are based on publicly available resources.
 
 ## CMU dict
-US English lexicon downloaded 2016-08-23
+US English lexicon downloaded 2016-09-23
 
 http://www.speech.cs.cmu.edu/cgi-bin/cmudict
 
@@ -18,7 +18,7 @@ http://www.speech.cs.cmu.edu/cgi-bin/cmudict
 
     `$ go run convertCMU2WS.go cmudict-0.7b.utf8 en-us_cmu.tab en-us_sampa_mary.tab  > cmudict-0.7b-ws.utf8`
 
- 4. Uploaded `cmudict-0.7b-ws.utf8` to git: `lexdata/en-us/cmudict/` 2016-08-23
+ 4. Uploaded `cmudict-0.7b-ws.utf8` to git: `lexdata/en-us/cmudict/` 2016-09-23
 
 
 ## NST Swedish
