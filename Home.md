@@ -22,8 +22,7 @@ http://www.speech.cs.cmu.edu/cgi-bin/cmudict
 
 
 ## NST Swedish
-NST Swedish pronunciation lexicon downloaded 2016-10-28
-(Oct 28: introduced r-coloured vowels)
+NST Swedish pronunciation lexicon downloaded 2016-08-25
 
 http://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-22&lang=nb
 
