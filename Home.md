@@ -44,7 +44,9 @@ http://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-22&lang=nb
 
     (unparsable lines will be printed to stderr and discarded)
 
- 5. Gzipped and uploaded `swe030224NST.pron-ws.utf8.gz` to git: `lexdata/sv-se/nst` 2016-09-23
+ 5. Gzipped and uploaded `swe030224NST.pron-ws.utf8.gz` to git: `lexdata/sv-se/nst` 2016-10-28
+
+(update 2016-10-28: added r-colored vowels)
 
 
 ## NST Norwegian Bokmål
