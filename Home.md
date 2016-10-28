@@ -22,7 +22,7 @@ http://www.speech.cs.cmu.edu/cgi-bin/cmudict
 
 
 ## NST Swedish
-NST Swedish pronunciation lexicon downloaded 2016-08-25
+NST Swedish pronunciation lexicon downloaded 2016-08-23
 
 http://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-22&lang=nb
 
