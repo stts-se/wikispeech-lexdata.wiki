@@ -8,9 +8,9 @@
 
      2. Check out source code
 
-    `~$ mkdir -p ~/go/src/github.com/stts-se`
+    `$ mkdir -p ~/go/src/github.com/stts-se`
 
-    `~$ cd ~/go/src/github.com/stts-se`
+    `$ cd ~/go/src/github.com/stts-se`
 
     `stts-se$ git clone git@github.com:stts-se/pronlex.git`
 
@@ -18,9 +18,9 @@
 
 2. Fetch the following repositories using `git clone`:
     
-     `~$ mkdir -p gitrepos`
+     `$ mkdir -p ~/gitrepos`
 
-     `~$ cd gitrepos`
+     `~$ cd ~/gitrepos`
 
      `gitrepos$ git clone git@github.com:stts-se/lexdata.git`
 
@@ -51,7 +51,7 @@
 
 3. US English
 
-     `pronlex$ go run lexio/import/import.go lexserver/pronlex.db en-us.cmu ~/gitrepos/lexdata/en-us/cmudict/cmudict-0.7b-ws.utf8 en-us_sampa_mary`
+    pronlex$ go run lexio/import/import.go lexserver/pronlex.db en-us.cmu ~/gitrepos/lexdata/en-us/cmudict/cmudict-0.7b-ws.utf8 en-us_sampa_mary
 
 
 ## Start the lexicon server
