@@ -1,5 +1,3 @@
-# Create db and start server
-
 ## Preparation steps
 
 1. Set up go and source code
