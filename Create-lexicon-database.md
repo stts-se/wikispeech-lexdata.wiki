@@ -10,7 +10,7 @@
 
     `~$ mkdir -p ~/go/src/github.com/stts-se`
 
-    `~$ cd ~/go/src/github.com/stts-se
+    `~$ cd ~/go/src/github.com/stts-se`
 
     `stts-se$ git clone git@github.com:stts-se/pronlex.git`
 
