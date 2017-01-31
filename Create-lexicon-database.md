@@ -2,18 +2,30 @@
 
 ## Preparation steps
 
-1. Fetch the following repositories using `git clone`:
+1. Set up go and source code
+
+     1. Install go following instructions here: https://golang.org/dl/
+
+     2. Check out source code
+
+    `~$ mkdir -p ~/go/src/github.com/stts-se`
+
+    `~$ cd ~/go/src/github.com/stts-se
+
+    `stts-se$ git clone git@github.com:stts-se/pronlex.git`
+
+ 
+
+2. Fetch the following repositories using `git clone`:
     
      `~$ mkdir -p gitrepos`
 
      `~$ cd gitrepos`
 
-     `gitrepos$ git clone git@github.com:stts-se/pronlex.git (source code)`
-
-     `gitrepos$ git clone git@github.com:stts-se/lexdata.git (lexicon resources -- this repository)`
+     `gitrepos$ git clone git@github.com:stts-se/lexdata.git`
 
 
-2. Prepare symbol set files
+3. Prepare symbol set files
     
      `gitrepos$ cd pronlex/lexserver`
 
@@ -21,7 +33,7 @@
 
      `lexserver$ cp ~/gitrepos/lexdata/*/*/*.tab symbol_set_file_area`
 
-3. Create an empty database
+4. Create an empty database
     
   `$ cd ~/gitrepos/pronlex`
   
