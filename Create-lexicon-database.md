@@ -20,7 +20,7 @@
     
      `$ mkdir -p ~/gitrepos`
 
-     `~$ cd ~/gitrepos`
+     `$ cd ~/gitrepos`
 
      `gitrepos$ git clone git@github.com:stts-se/lexdata.git`
 
