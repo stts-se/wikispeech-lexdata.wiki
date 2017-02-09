@@ -1,8 +1,8 @@
 ## Preparation steps
 
-1. Set up go and source code
+1. Set up `go` and source code
 
-     1. Install go following instructions here: https://golang.org/dl/ (source code tested with go1.7.4 as of 2017-01-31)
+     1. Install `go` following the instructions here: https://golang.org/dl/ (source code tested with go1.7.4 as of 2017-01-31)
 
      2. Check out source code
 
