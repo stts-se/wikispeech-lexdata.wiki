@@ -22,7 +22,7 @@ http://www.speech.cs.cmu.edu/cgi-bin/cmudict
 
  4. Uploaded `cmudict-0.7b-ws.utf8` to git: `lexdata/en-us/cmudict/` 2017-02-16
 
-update 2017-02-16: new line format!
+Update 2017-02-16: new line format
 
 ## NST Swedish
 NST Swedish pronunciation lexicon downloaded 2016-08-23
@@ -49,9 +49,9 @@ http://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-22&lang=nb
 
  5. Gzipped and uploaded `swe030224NST.pron-ws.utf8.gz` to git: `lexdata/sv-se/nst` 2017-02-16
 
-update 2016-10-28: added r-colored vowels
+Update 2016-10-28: added r-colored vowels
 
-update 2017-02-16: new line format!
+Update 2017-02-16: new line format
 
 
 ## NST Norwegian Bokmål
@@ -79,4 +79,4 @@ http://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-23&lang=nb
 
  5. Gzipped and uploaded `nor030224NST.pron-ws.utf8.gz` to git: `lexdata/nb-no/nst` 2017-02-16
 
-update 2017-02-16: new line format!
+Update 2017-02-16: new line format
