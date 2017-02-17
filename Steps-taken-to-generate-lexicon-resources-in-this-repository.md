@@ -4,7 +4,7 @@ Steps taken to generate lexicon resources in this repository.
 
 All lexicon resources here are based on publicly available resources.
 
-N.B. Update 2017-02-16: new line format! If you update the pronlex git, you also need to download the new lexicon files from here and generate a new pronlex db.
+N.B. Update 2017-02-17: new line format! If you update the pronlex git, you also need to download the new lexicon files from here and generate a new pronlex db.
 
 ## CMU dict
 US English lexicon downloaded 2016-09-23
@@ -20,9 +20,9 @@ http://www.speech.cs.cmu.edu/cgi-bin/cmudict
 
     `$ go run CMU2WS.go cmudict-0.7b.utf8 en-us_cmu.tab en-us_sampa_mary.tab  > cmudict-0.7b-ws.utf8`
 
- 4. Uploaded `cmudict-0.7b-ws.utf8` to git: `lexdata/en-us/cmudict/` 2017-02-16
+ 4. Uploaded `cmudict-0.7b-ws.utf8` to git: `lexdata/en-us/cmudict/` 2017-02-17
 
-Update 2017-02-16: new line format
+Update 2017-02-17: new line format
 
 ## NST Swedish
 NST Swedish pronunciation lexicon downloaded 2016-08-23
@@ -47,11 +47,11 @@ http://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-22&lang=nb
 
     (unparsable lines will be printed to stderr and discarded)
 
- 5. Gzipped and uploaded `swe030224NST.pron-ws.utf8.gz` to git: `lexdata/sv-se/nst` 2017-02-16
+ 5. Gzipped and uploaded `swe030224NST.pron-ws.utf8.gz` to git: `lexdata/sv-se/nst` 2017-02-17
 
 Update 2016-10-28: added r-colored vowels
 
-Update 2017-02-16: new line format
+Update 2017-02-17: new line format
 
 
 ## NST Norwegian Bokmål
@@ -77,6 +77,6 @@ http://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-23&lang=nb
 
     (unparsable lines will be printed to stderr and discarded)
 
- 5. Gzipped and uploaded `nor030224NST.pron-ws.utf8.gz` to git: `lexdata/nb-no/nst` 2017-02-16
+ 5. Gzipped and uploaded `nor030224NST.pron-ws.utf8.gz` to git: `lexdata/nb-no/nst` 2017-02-17
 
-Update 2017-02-16: new line format
+Update 2017-02-17: new line format
