@@ -1,19 +1,20 @@
 ## Preparation steps
 
-1. Set up `go` and source code
+1. Set up `go` and sqlite3
 
      1. Install `go` following the instructions here: https://golang.org/dl/ (source code tested with go1.7.4 as of 2017-01-31)
 
      2. Set your `$GOPATH` (we suggest `~/go`). Make sure `$GOPATH/bin` is in `$PATH`.
 
-     3. Clone the source code
+     3. Install [Sqlite3](https://www.sqlite.org/)
+
+2. Clone the source code
 
     `$ mkdir -p $GOPATH/src/github.com/stts-se`  
     `$ cd $GOPATH/src/github.com/stts-se`  
     `stts-se$ git clone git@github.com:stts-se/pronlex.git`  
 
  
-
 3. Clone the lexdata repository:
     
      `$ mkdir -p ~/gitrepos`  
