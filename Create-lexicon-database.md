@@ -4,17 +4,19 @@
 
      1. Install `go` following the instructions here: https://golang.org/dl/ (source code tested with go1.7.4 as of 2017-01-31)
 
-     2. Check out source code
+     2. Set your `$GOPATH` (we suggest `~/go`). Make sure `$GOPATH/bin` is in `$PATH`.
 
-    `$ mkdir -p ~/go/src/github.com/stts-se`
+     3. Clone the source code
 
-    `$ cd ~/go/src/github.com/stts-se`
+    `$ mkdir -p $GOPATH/src/github.com/stts-se`
+
+    `$ cd $GOPATH/src/github.com/stts-se`
 
     `stts-se$ git clone git@github.com:stts-se/pronlex.git`
 
  
 
-2. Fetch the following repositories using `git clone`:
+3. Clone the lexdata repository:
     
      `$ mkdir -p ~/gitrepos`
 
@@ -23,7 +25,7 @@
      `gitrepos$ git clone git@github.com:stts-se/lexdata.git`
 
 
-3. Prepare symbol set files
+4. Prepare symbol set files
     
      `gitrepos$ cd pronlex/lexserver`
 
@@ -33,7 +35,7 @@
 
 4. Create an empty database
     
-  `$ cd ~/gitrepos/pronlex`
+  `$ cd $GOPATH/src/github.com/stts-se/pronlex`
   
   `pronlex$ go run dbapi/createEmptyDB/createEmptyDB.go lexserver/pronlex.db`
 
