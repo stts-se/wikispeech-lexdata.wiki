@@ -16,3 +16,8 @@ Lexicon file:~/gitrepos/lexdata/nb-no/nst/nor030224NST.pron-ws.utf8.gz
 Lexicon name: en-us.cmu  
 Symbol set: en-us_sampa_mary  
 Lexicon file:~/gitrepos/lexdata/en-us/cmudict/cmudict-0.7b-ws.utf8  
+
+
+***
+
+pre-requirements: https://github.com/stts-se/lexdata/wiki/Create-lexicon-database
