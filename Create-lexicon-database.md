@@ -17,7 +17,12 @@
 3. Download dependencies
     
     `$ cd $GOPATH/src/github.com/stts-se/pronlex`   
-    `pronlex$ go get ./...`
+
+    `pronlex$ go get ./...`   
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  or, if you want to know what's going on:    
+    `pronlex$ go get -v ./...`
+
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  Please note that the verbosity flag may give you a few confusing warnings, but you will at least see what packages are being processed.
 
 4. Clone the lexdata repository:
     
