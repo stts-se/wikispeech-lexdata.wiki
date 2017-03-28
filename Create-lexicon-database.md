@@ -55,23 +55,3 @@
     lexserver$ go run *.go
 
 
-## Import lexicon files
-
-Use your browser to visit [localhost:8787/admin/lex_import](http://localhost:8787/admin/lex_import)  
-
-As of 2017-02-23, you should be able to import the following lexicon data:
-
-#### Swedish  
-Lexicon name: sv-se.nst  
-Symbol set: sv-se_ws-sampa  
-Lexicon file:~/gitrepos/lexdata/sv-se/nst/swe030224NST.pron-ws.utf8.gz  
-
-#### Norwegian Bokmål  
-Lexicon name: nb-no.nst  
-Symbol set: nb-no_ws-sampa  
-Lexicon file:~/gitrepos/lexdata/nb-no/nst/nor030224NST.pron-ws.utf8.gz  
-
-#### US English  
-Lexicon name: en-us.cmu  
-Symbol set: en-us_sampa_mary  
-Lexicon file:~/gitrepos/lexdata/en-us/cmudict/cmudict-0.7b-ws.utf8  
