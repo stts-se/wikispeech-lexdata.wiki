@@ -27,4 +27,4 @@ This will validate each entry according to the validation rules of it's associat
 
 ***
 
-pre-requirements: https://github.com/stts-se/lexdata/wiki/Create-lexicon-database
+Prerequirements: https://github.com/stts-se/lexdata/wiki/Create-lexicon-database
