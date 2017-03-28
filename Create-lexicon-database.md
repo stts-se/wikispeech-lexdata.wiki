@@ -15,8 +15,11 @@
     `stts-se$ git clone https://github.com/stts-se/pronlex.git`  
 
 3. Download dependencies
+    
+    `$ cd pronlex`
+    `pronlex$ go get ./...`
 
-    `go get` stuff, TODO: Find out what we need to do here (Hanna 20170328)
+    N.B.: these `go get` instructions are work in progress (Hanna 20170328)
  
 4. Clone the lexdata repository:
     
