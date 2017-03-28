@@ -12,7 +12,7 @@
 
     `$ mkdir -p $GOPATH/src/github.com/stts-se`  
     `$ cd $GOPATH/src/github.com/stts-se`  
-    `stts-se$ git clone git@github.com:stts-se/pronlex.git`  
+    `stts-se$ git clone https://github.com/stts-se/pronlex.git`  
 
 3. Download dependencies
 
@@ -22,7 +22,7 @@
     
      `$ mkdir -p ~/gitrepos`  
      `$ cd ~/gitrepos`  
-     `gitrepos$ git clone git@github.com:stts-se/lexdata.git`
+     `gitrepos$ git clone https://github.com/stts-se/lexdata.git`
 
 
 5. Prepare symbol set files
