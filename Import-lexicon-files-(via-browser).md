@@ -1,5 +1,3 @@
-## Import lexicon files
-
 Use your browser to visit [localhost:8787/admin/lex_import](http://localhost:8787/admin/lex_import)  
 
 As of 2017-02-23, you should be able to import the following lexicon data:
