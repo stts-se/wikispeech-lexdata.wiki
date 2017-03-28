@@ -2,7 +2,7 @@
 
 1. Set up `go` and sqlite3
 
-     1. Install `go` following the instructions here: https://golang.org/dl/ (source code tested with go1.7.4 as of 2017-01-31)
+     1. Install `go` following the instructions here: https://golang.org/dl/ (source code tested with go1.7.4 as of 2017-01-31, but we will upgrade to, and maybe even require, 1.8 in the near future)
 
      2. Set your `$GOPATH` (we suggest `~/go`). Make sure `$GOPATH/bin` is in `$PATH`.
 
