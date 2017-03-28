@@ -19,8 +19,6 @@
     `$ cd $GOPATH/src/github.com/stts-se/pronlex`   
     `pronlex$ go get ./...`
 
-    N.B.: these `go get` instructions are work in progress (Hanna 20170328)
- 
 4. Clone the lexdata repository:
     
      `$ mkdir -p ~/gitrepos`  
