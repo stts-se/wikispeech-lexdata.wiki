@@ -1,3 +1,5 @@
+<!--     $ cd $GOPATH/src/github.com/stts-se/pronlex -->
+
 #### Swedish
 
     pronlex$ go run lexio/import/import.go lexserver/pronlex.db sv-se.nst ~/gitrepos/lexdata/sv-se/nst/swe030224NST.pron-ws.utf8.gz sv-se_ws-sampa 
