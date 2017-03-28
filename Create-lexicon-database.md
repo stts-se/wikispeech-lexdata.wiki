@@ -14,24 +14,27 @@
     `$ cd $GOPATH/src/github.com/stts-se`  
     `stts-se$ git clone git@github.com:stts-se/pronlex.git`  
 
+3. Download dependencies
+
+    `go get` stuff, TODO: Find out what we need to do here (Hanna 20170328)
  
-3. Clone the lexdata repository:
+4. Clone the lexdata repository:
     
      `$ mkdir -p ~/gitrepos`  
      `$ cd ~/gitrepos`  
      `gitrepos$ git clone git@github.com:stts-se/lexdata.git`
 
 
-4. Prepare symbol set files
+5. Prepare symbol set files
     
      `gitrepos$ cd pronlex/lexserver`  
      `lexserver$ mkdir symbol_set_file_area`  
      `lexserver$ cp ~/gitrepos/lexdata/*/*/*.tab symbol_set_file_area`
 
-4. Create an empty database
+6. Create an empty database
     
-  `$ cd $GOPATH/src/github.com/stts-se/pronlex`  
-  `pronlex$ go run dbapi/createEmptyDB/createEmptyDB.go lexserver/pronlex.db`  
+      `$ cd $GOPATH/src/github.com/stts-se/pronlex`  
+      `pronlex$ go run dbapi/createEmptyDB/createEmptyDB.go lexserver/pronlex.db`  
 
 ## II. [Import lexicon files (command line)](https://github.com/stts-se/lexdata/wiki/Import-lexicon-files-(command-line))
 
