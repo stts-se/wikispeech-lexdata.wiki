@@ -1,6 +1,6 @@
-As of 2017-02-23, you should be able to import the following lexicon data:
+As of 2017-02-23, you should be able to import the lexicon data below.
 
-<!--     $ cd $GOPATH/src/github.com/stts-se/pronlex -->
+Before you start, `cd` to this folder: `$GOPATH/src/github.com/stts-se/pronlex`
 
 #### Swedish
 
@@ -24,3 +24,7 @@ The instructions above will load lexicon files without validation. If you want t
      $GOPATH/src/github.com/stts-se/pronlex/lexserver/symbol_set_file_area
 
 This will validate each entry according to the validation rules of it's associated project/language, and add the validation messages to the database.
+
+***
+
+pre-requirements: https://github.com/stts-se/lexdata/wiki/Create-lexicon-database
