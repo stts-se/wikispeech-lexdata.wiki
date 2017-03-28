@@ -1,3 +1,5 @@
+As of 2017-02-23, you should be able to import the following lexicon data:
+
 <!--     $ cd $GOPATH/src/github.com/stts-se/pronlex -->
 
 #### Swedish
