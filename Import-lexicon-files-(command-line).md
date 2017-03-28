@@ -1,4 +1,4 @@
-As of 2017-02-23, you should be able to import the lexicon data below.
+As of 2017-02-23, you should be able to import the lexicon data below. Please note that this it take some time to load some of the larger lexicon files.
 
 Before you start, `cd` to this folder: `$GOPATH/src/github.com/stts-se/pronlex`
 
