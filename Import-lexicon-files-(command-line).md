@@ -2,7 +2,7 @@
 
     `pronlex$ go run lexio/import/import.go lexserver/pronlex.db sv-se.nst ~/gitrepos/lexdata/sv-se/nst/swe030224NST.pron-ws.utf8.gz sv-se_ws-sampa `
 
-#### Norwegian
+#### Norwegian Bokmål
 
     `pronlex$ go run lexio/import/import.go lexserver/pronlex.db nb-no.nst ~/gitrepos/lexdata/nb-no/nst/nor030224NST.pron-ws.utf8.gz nb-no_ws-sampa`
 
