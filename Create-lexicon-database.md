@@ -49,9 +49,15 @@
     `pronlex$ go run lexio/import/import.go lexserver/pronlex.db en-us.cmu ~/gitrepos/lexdata/en-us/cmudict/cmudict-0.7b-ws.utf8 en-us_sampa_mary`
 -->
 
+## [Import lexicon files (command line)](https://github.com/stts-se/lexdata/wiki/Import-lexicon-files-(command-line))
+
+Follow the link here if you want to import the lexicon files from the command line.
+
 ## Start the lexicon server
 
     pronlex$ cd lexserver
     lexserver$ go run *.go
 
+## [Import lexicon files (if you via browser)](https://github.com/stts-se/lexdata/wiki/Import-lexicon-files-(via-browser))
 
+Follow the link here if you want to import the lexicon files via your browser.
