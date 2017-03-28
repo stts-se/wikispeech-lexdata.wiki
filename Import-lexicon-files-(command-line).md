@@ -14,7 +14,13 @@ As of 2017-02-23, you should be able to import the following lexicon data:
 
     pronlex$ go run lexio/import/import.go lexserver/pronlex.db en-us.cmu ~/gitrepos/lexdata/en-us/cmudict/cmudict-0.7b-ws.utf8 en-us_sampa_mary
 
-<!--
-github.com/stts-se/pronlex$ go run lexio/import/import.go pronlex.db sv-se.nst [LEX FILE FOLDER]/sv-se/nst/swe030224NST.pron-ws.utf8.gz sv-se_ws-sampa [SYMBOLSET FOLDER]
-# [SYMBOLSET FOLDER] is used for validation upon import. skip if you don't want validation (it takes some extra time).
--->
+
+***
+
+#### Validation
+
+The instructions above will load lexicon files without validation. If you want to include validation, add as a last argument the folder where the symbol set files are located, probably this folder:
+
+     $GOPATH/src/github.com/stts-se/pronlex/lexserver/symbol_set_file_area
+
+This will validate each entry according to the validation rules of it's associated project/language, and add the validation messages to the database.
