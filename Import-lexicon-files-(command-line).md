@@ -23,9 +23,9 @@ The instructions above will load lexicon files without validation. If you want t
 
      $GOPATH/src/github.com/stts-se/pronlex/lexserver/symbol_set_file_area
 
-For example:
+Example exec (Swedish):  
 
-    pronlex$ go run lexio/import/import.go lexserver/pronlex.db sv-se.nst ~/gitrepos/lexdata/sv-se/nst/swe030224NST.pron-ws.utf8.gz sv-se_ws-sampa lexserver/symbol_set_file_area
+     pronlex$ go run lexio/import/import.go lexserver/pronlex.db sv-se.nst ~/gitrepos/lexdata/sv-se/nst/swe030224NST.pron-ws.utf8.gz sv-se_ws-sampa lexserver/symbol_set_file_area
 
 This will validate each entry according to the validation rules of it's associated project/language, and add the validation messages to the database.
 
