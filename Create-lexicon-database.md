@@ -16,7 +16,7 @@
 
 3. Download dependencies
     
-    `$ cd pronlex`
+    `$ cd pronlex`   
     `pronlex$ go get ./...`
 
     N.B.: these `go get` instructions are work in progress (Hanna 20170328)
