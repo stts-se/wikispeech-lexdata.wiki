@@ -16,7 +16,7 @@
 
 3. Download dependencies
     
-    `stts-se$ cd pronlex`   
+    `$ cd $GOPATH/src/github.com/stts-se/pronlex`   
     `pronlex$ go get ./...`
 
     N.B.: these `go get` instructions are work in progress (Hanna 20170328)
@@ -30,7 +30,7 @@
 
 5. Prepare symbol set files
     
-     `gitrepos$ cd pronlex/lexserver`  
+     `$ cd $GOPATH/src/github.com/stts-se/pronlex/lexserver`  
      `lexserver$ mkdir symbol_set_file_area`  
      `lexserver$ cp ~/gitrepos/lexdata/*/*/*.tab symbol_set_file_area`
 
