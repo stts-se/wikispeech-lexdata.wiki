@@ -1,4 +1,4 @@
-## Preparation steps
+## I. Preparation steps
 
 1. Set up `go` and sqlite3
 
@@ -33,15 +33,15 @@
   `$ cd $GOPATH/src/github.com/stts-se/pronlex`  
   `pronlex$ go run dbapi/createEmptyDB/createEmptyDB.go lexserver/pronlex.db`  
 
-## [Import lexicon files (command line)](https://github.com/stts-se/lexdata/wiki/Import-lexicon-files-(command-line))
+## II. [Import lexicon files (command line)](https://github.com/stts-se/lexdata/wiki/Import-lexicon-files-(command-line))
 
 Follow the instructions here if you want to import the lexicon files from the command line.
 
-## Start the lexicon server
+## III. Start the lexicon server
 
     pronlex$ cd lexserver
     lexserver$ go run *.go
 
-## [Import lexicon files (via browser)](https://github.com/stts-se/lexdata/wiki/Import-lexicon-files-(via-browser))
+## IV. [Import lexicon files (via browser)](https://github.com/stts-se/lexdata/wiki/Import-lexicon-files-(via-browser))
 
 Follow the instructions here if you want to import the lexicon files via your browser.
