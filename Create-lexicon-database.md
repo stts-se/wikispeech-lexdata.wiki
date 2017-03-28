@@ -42,6 +42,6 @@ Follow the instructions here if you want to import the lexicon files from the co
     pronlex$ cd lexserver
     lexserver$ go run *.go
 
-## [Import lexicon files (if you via browser)](https://github.com/stts-se/lexdata/wiki/Import-lexicon-files-(via-browser))
+## [Import lexicon files (via browser)](https://github.com/stts-se/lexdata/wiki/Import-lexicon-files-(via-browser))
 
 Follow the instructions here if you want to import the lexicon files via your browser.
