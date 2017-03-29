@@ -1,6 +1,12 @@
 ## I. Preparation steps
 
-1. Set up `go` and sqlite3
+1. Prerequisites
+
+     If you're on Linux, you may need to install `gcc` and `build-essential` for the `sqlite3` go adapter to work properly below:   
+     `$ sudo apt-get install gcc`   
+     `$ sudo apt-get install build-essential`
+
+2. Set up `go` and sqlite3
 
      1. Install `go` following the instructions here: https://golang.org/dl/ (source code tested with go 1.8 as of 2017-03-28, but for now, 1.7 is also supported, although we will probably require 1.8 in the near future)
 
@@ -10,13 +16,13 @@
 
      3. Install [Sqlite3](https://www.sqlite.org/)
 
-2. Clone the source code
+3. Clone the source code
 
     `$ mkdir -p $GOPATH/src/github.com/stts-se`  
     `$ cd $GOPATH/src/github.com/stts-se`  
     `stts-se$ git clone https://github.com/stts-se/pronlex.git`  
 
-3. Download dependencies
+4. Download dependencies
     
     `$ cd $GOPATH/src/github.com/stts-se/pronlex`   
 
@@ -26,20 +32,20 @@
 
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  Please note that the verbosity flag may give you a few confusing warnings, but you will at least see what packages are being processed.
 
-4. Clone the lexdata repository:
+5. Clone the lexdata repository:
     
      `$ mkdir -p ~/gitrepos`  
      `$ cd ~/gitrepos`  
      `gitrepos$ git clone https://github.com/stts-se/lexdata.git`
 
 
-5. Prepare symbol set files
+6. Prepare symbol set files
     
      `$ cd $GOPATH/src/github.com/stts-se/pronlex/lexserver`  
      `lexserver$ mkdir symbol_set_file_area`  
      `lexserver$ cp ~/gitrepos/lexdata/*/*/*.tab symbol_set_file_area`
 
-6. Create an empty database
+7. Create an empty database
     
       `$ cd $GOPATH/src/github.com/stts-se/pronlex`  
       `pronlex$ go run dbapi/createEmptyDB/createEmptyDB.go lexserver/pronlex.db`  
