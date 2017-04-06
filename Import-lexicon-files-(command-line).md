@@ -26,7 +26,7 @@ Before you start, `cd` to this folder: `$GOPATH/src/github.com/stts-se/pronlex`
 
 #### Validation
 
-The instructions above will load lexicon files without validation. If you want to include validation, add the flag `-validate` to your command. Please note that the flag has to be set _before_ the other arguments.
+The instructions above will load lexicon files without validation. If you want to include validation, add the flag `-validate` to your command. Please note that the flag has to be inserted _before_ the other arguments.
 
 Example exec (Swedish):  
 
