@@ -34,7 +34,7 @@ Example exec (Swedish):
 
 Example exec (US English):  
 
-    pronlex$ go run lexio/import/import.go lexserver/pronlex.db en-us.cmu ~/gitrepos/lexdata/en-us/cmudict/cmudict-0.7b-ws.utf8 en-us_sampa_mary lexserver/symbol_set_file_area
+    pronlex$ go run lexio/import/import.go -validate lexserver/pronlex.db en-us.cmu ~/gitrepos/lexdata/en-us/cmudict/cmudict-0.7b-ws.utf8 en-us_sampa_mary lexserver/symbol_set_file_area
 
 
 This will validate each entry according to the validation rules of it's associated project/language, and add the validation messages to the database.
