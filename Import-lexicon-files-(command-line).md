@@ -16,7 +16,7 @@ Before you start, `cd` to this folder: `$GOPATH/src/github.com/stts-se/pronlex`
 
 #### Test Arabic
 
-    pronlex$ go run lexio/import/import.go lexserver/pronlex.db ar-test ~/git/lexdata/ar/ar_TEST.pron-ws.utf8 ar_ws-sampa
+    pronlex$ go run lexio/import/import.go lexserver/pronlex.db ar-test ~/gitrepos/lexdata/ar/ar_TEST.pron-ws.utf8 ar_ws-sampa
 
 ***
 
