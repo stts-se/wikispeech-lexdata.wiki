@@ -20,7 +20,7 @@ Before you start, `cd` to this folder: `$GOPATH/src/github.com/stts-se/pronlex`
 
 #### Test Arabic
 
-    pronlex$ go run lexio/import/import.go lexserver/pronlex.db ar-test ~/gitrepos/lexdata/ar/ar_TEST.pron-ws.utf8 ar_ws-sampa $GOPATH/src/github.com/stts-se/pronlex/lexserver/symbol_set_file_area
+    pronlex$ go run lexio/import/import.go lexserver/pronlex.db ar-test ~/gitrepos/lexdata/ar/TEST/ar_TEST.pron-ws.utf8 ar_ws-sampa $GOPATH/src/github.com/stts-se/pronlex/lexserver/symbol_set_file_area
 
 ***
 
