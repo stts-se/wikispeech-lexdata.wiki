@@ -22,7 +22,7 @@ http://www.speech.cs.cmu.edu/cgi-bin/cmudict
 
  4. Uploaded `cmudict-0.7b-ws.utf8` to git: `lexdata/en-us/cmudict/` 2017-05-09
 
-Update 2017-02-17: new line format
+Update 2017-02-17: new line format  
 Update 2017-05-09: new mapper file (ws-sampa) and corrected mapping for secondary stress
 
 ## NST Swedish
