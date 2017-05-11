@@ -24,7 +24,11 @@ Before you start, `cd` to this folder: `$GOPATH/src/github.com/stts-se/pronlex`
 
 ***
 
-#### Validation
+#### `replace` flag
+
+Using the flag `-replace`, any pre-existing lexicon with the same name will be deleted before the specified file is loaded. Please note that the flags has to be inserted _before_ the other arguments.
+
+#### `validate` flag
 
 The instructions above will load lexicon files without validation. If you want to include validation, add the flag `-validate` to your command. Please note that the flag has to be inserted _before_ the other arguments.
 
