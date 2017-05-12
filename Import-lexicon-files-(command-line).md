@@ -26,7 +26,7 @@ Before you start, `cd` to this folder: `$GOPATH/src/github.com/stts-se/pronlex`
 
 #### `replace` flag
 
-Using the flag `-replace`, any pre-existing lexicon with the same name will be deleted before the specified file is loaded. Please note that the flags has to be inserted _before_ the other arguments.
+Using the flag `-replace`, any pre-existing lexicon with the same name will be deleted before the specified file is loaded. Please note that the flag has to be inserted _before_ the other arguments.
 
 #### `validate` flag
 
