@@ -48,7 +48,7 @@
 7. Create an empty database
     
       `$ cd $GOPATH/src/github.com/stts-se/pronlex`  
-      `pronlex$ go run dbapi/createEmptyDB/createEmptyDB.go lexserver/pronlex.db`  
+      `pronlex$ go run cmd/createEmptyDB/createEmptyDB.go lexserver/pronlex.db`  
 
 ## II. [Import lexicon files (command line)](https://github.com/stts-se/lexdata/wiki/Import-lexicon-files-(command-line))
 
