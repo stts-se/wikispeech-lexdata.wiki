@@ -16,7 +16,7 @@ Before you start, `cd` to this folder: `$GOPATH/src/github.com/stts-se/pronlex`
 
 #### US English
 
-    pronlex$ go run cmd/lexio/import/import.go lexserver/pronlex.db en-us.cmu ~/gitrepos/lexdata/en-us/cmudict/cmudict-0.7b-ws.utf8 en-us_sampa_mary lexserver/symbol_set_file_area
+    pronlex$ go run cmd/lexio/import/import.go lexserver/pronlex.db en-us.cmu ~/gitrepos/lexdata/en-us/cmudict/cmudict-0.7b-ws.utf8 en-us_ws-sampa lexserver/symbol_set_file_area
 
 #### Test Arabic
 
