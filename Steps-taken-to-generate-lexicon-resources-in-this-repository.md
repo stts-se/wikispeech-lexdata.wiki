@@ -52,9 +52,9 @@ http://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-22&lang=nb
 
  5. Gzipped and uploaded `swe030224NST.pron-ws.utf8.gz` to git: `lexdata/sv-se/nst` 2017-02-17
 
-Update 2016-10-28: added r-colored vowels
-
-Update 2017-02-17: new line format
+Update 2016-10-28: added r-colored vowels   
+Update 2017-02-17: new line format   
+Update 2017-05-29: small update (moved one instance of secondary stress)
 
 
 ## NST Norwegian Bokmål
