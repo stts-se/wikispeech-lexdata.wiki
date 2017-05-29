@@ -25,6 +25,7 @@ http://www.speech.cs.cmu.edu/cgi-bin/cmudict
 Update 2017-02-17: new line format  
 Update 2017-05-09: new mapper file (ws-sampa) and corrected mapping for secondary stress  
 Update 2017-05-11: updated filter for stress placement, and added syllable boundaries  
+
 N.B.! The g2p file above is found in the new git repos rb2gp: https://github.com/stts-se/rbg2p/blob/master/server/g2p_files/enu_cmu_syll.g2p
 
 ## NST Swedish
@@ -82,4 +83,5 @@ http://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-23&lang=nb
 
  5. Gzipped and uploaded `nor030224NST.pron-ws.utf8.gz` to git: `lexdata/nb-no/nst` 2017-02-17
 
-Update 2017-02-17: new line format
+Update 2017-02-17: new line format   
+Update 2017-05-29: small update (changed stress placement)
