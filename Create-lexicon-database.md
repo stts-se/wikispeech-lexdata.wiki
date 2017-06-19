@@ -43,7 +43,10 @@
     
      `$ cd $GOPATH/src/github.com/stts-se/pronlex/lexserver`  
      `lexserver$ mkdir symbol_set_file_area`  
-     `lexserver$ cp ~/gitrepos/lexdata/*/*/*.tab symbol_set_file_area`
+     `lexserver$ cp ~/gitrepos/lexdata/*/*/*.tab symbol_set_file_area`   
+     `lexserver$ cp ~/gitrepos/lexdata/mappers.txt symbol_set_file_area`  
+
+The last command is optional, it copies pre-defined mapper definitions and tests.
 
 7. Create an empty database
     
