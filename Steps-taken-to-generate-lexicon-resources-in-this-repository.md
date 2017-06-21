@@ -18,7 +18,7 @@ http://www.speech.cs.cmu.edu/cgi-bin/cmudict
 
  3. Converted file to Wikispeech format (incl syllable boundaries) using `go` package `pronlex/cmd/lexio/convert/CMU2WS`:
 
-    `$ go run CMU2WS.go cmudict-0.7b.utf8 en-us_cmu.tab en-us_ws-sampa.tab enu_cmu_syll.g2p > cmudict-0.7b-ws.utf8`
+    `$ go run CMU2WS.go cmudict-0.7b.utf8 en-us_cmu.sym en-us_ws-sampa.sym enu_cmu_syll.g2p > cmudict-0.7b-ws.utf8`
 
  4. Uploaded `cmudict-0.7b-ws.utf8` to git: `lexdata/en-us/cmudict/` 2017-05-09
 
@@ -47,7 +47,7 @@ http://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-22&lang=nb
 
  4. Converted file to Wikispeech format using `go` package `pronlex/cmd/lexio/convert/svSeNST2WS`:
 
-    `$ go run svSeNST2WS.go swe030224NST.pron.utf8 sv-se_nst-xsampa.tab sv-se_ws-sampa.tab > swe030224NST.pron-ws.utf8`
+    `$ go run svSeNST2WS.go swe030224NST.pron.utf8 sv-se_nst-xsampa.sym sv-se_ws-sampa.sym > swe030224NST.pron-ws.utf8`
 
     (unparsable lines will be printed to stderr and discarded)
 
@@ -77,7 +77,7 @@ http://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-23&lang=nb
 
  4. Converted file to Wikispeech format using `go` package `pronlex/cmd/lexio/convert/nbNoNST2WS`:
 
-    `$ go run nbNoNST2WS.go nor030224NST.pron.utf8 nb-no_nst-xsampa.tab nb-no_ws-sampa.tab  >| nor030224NST.pron-ws.utf8`
+    `$ go run nbNoNST2WS.go nor030224NST.pron.utf8 nb-no_nst-xsampa.sym nb-no_ws-sampa.sym  >| nor030224NST.pron-ws.utf8`
 
     (unparsable lines will be printed to stderr and discarded)
 
