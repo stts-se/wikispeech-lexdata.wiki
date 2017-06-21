@@ -1,4 +1,4 @@
-Use your browser to visit [localhost:8787/admin/lex_import](http://localhost:8787/admin/lex_import)  
+Use your browser to visit [localhost:8787/admin/lex_import_page](http://localhost:8787/admin/lex_import_page)  
 
 As of 2017-02-23, you should be able to import the lexicon data below. Please note that it may take some time to load some of the larger lexicon files.
 
