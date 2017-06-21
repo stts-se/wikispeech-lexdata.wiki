@@ -39,12 +39,13 @@
      `gitrepos$ git clone https://github.com/stts-se/lexdata.git`
 
 
-6. Prepare symbol set files
+6. Prepare symbol sets and symbol set mappers/converters
     
      `$ cd $GOPATH/src/github.com/stts-se/pronlex/lexserver`  
      `lexserver$ mkdir symbol_set_file_area`  
      `lexserver$ cp ~/gitrepos/lexdata/*/*/*.tab symbol_set_file_area`   
      `lexserver$ cp ~/gitrepos/lexdata/mappers.txt symbol_set_file_area`  
+     `lexserver$ cp -r ~/gitrepos/lexdata/converters/*.cnv symbol_set_file_area`  
 
 The last command is optional, it copies pre-defined mapper definitions and tests.
 
