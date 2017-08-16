@@ -49,12 +49,6 @@
 
 The last command is optional, it copies pre-defined mapper definitions and tests.
 
-7. Create an empty database
-    
-      `$ cd $GOPATH/src/github.com/stts-se/pronlex`  
-      `pronlex$ mkdir lexserver/db_files`  
-      `pronlex$ go run cmd/lexio/createEmptyDB/createEmptyDB.go lexserver/db_files/pronlex.db`  
-
 ## II. [Import lexicon files (command line)](https://github.com/stts-se/lexdata/wiki/Import-lexicon-files-(command-line))
 
 Follow the instructions here if you want to import the lexicon files from the command line.
