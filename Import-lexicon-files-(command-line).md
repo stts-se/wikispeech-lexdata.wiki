@@ -1,10 +1,10 @@
-# Create an empty database
+## Create an empty database
     
       $ cd $GOPATH/src/github.com/stts-se/pronlex
       pronlex$ mkdir lexserver/db_files
       pronlex$ go run cmd/lexio/createEmptyDB/createEmptyDB.go lexserver/db_files/pronlex.db
 
-# Import lexicon files
+## Import the files
 
 You should be able to import the lexicon data below. Please note that it may take some time to load some of the larger lexicon files.
 
