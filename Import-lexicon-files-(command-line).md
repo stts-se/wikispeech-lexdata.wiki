@@ -56,7 +56,7 @@ This will validate each entry according to the validation rules of it's associat
 
 #### `quiet` flag (upcoming feature)
 
-Using the flag `-quiet`, the import command will not print continuous info on the amount of entries loaded (which may clog log files).
+This flag will stop the import command from printing continuous info on the amount of entries loaded (which may clog your log files).
 
 
 ***
