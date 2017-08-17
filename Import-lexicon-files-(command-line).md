@@ -31,14 +31,17 @@ Before you start, `cd` to this folder: `$GOPATH/src/github.com/stts-se/pronlex`
     pronlex$ go run cmd/lexio/import/import.go lexserver/db_files/pronlex.db ar-test ~/gitrepos/lexdata/ar/TEST/ar_TEST.pron-ws.utf8 ar_ws-sampa $GOPATH/src/github.com/stts-se/pronlex/lexserver/symbol_set_file_area
 
 ***
+### Flags
+
+Please note that flags have to be inserted _before_ the other arguments.
 
 #### `replace` flag
 
-Using the flag `-replace`, any pre-existing lexicon with the same name will be deleted before the specified file is loaded. Please note that the flag has to be inserted _before_ the other arguments.
+Using the flag `-replace`, any pre-existing lexicon with the same name will be deleted before the specified file is loaded. 
 
 #### `validate` flag
 
-The instructions above will load lexicon files without validation. If you want to include validation, add the flag `-validate` to your command. Please note that the flag has to be inserted _before_ the other arguments.
+The instructions above will load lexicon files without validation. If you want to include validation, add the flag `-validate` to your command.
 
 Example exec (Swedish):  
 
@@ -50,6 +53,11 @@ Example exec (US English):
 
 
 This will validate each entry according to the validation rules of it's associated project/language, and add the validation messages to the database.
+
+#### `quiet` flag (upcoming feature)
+
+Using the flag `-quiet`, the import command will not print continuous info on the amount of entries loaded (which may clog log files).
+
 
 ***
 
