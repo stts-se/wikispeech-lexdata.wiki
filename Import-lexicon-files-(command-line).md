@@ -54,7 +54,7 @@ Example exec (US English):
 
 This will validate each entry according to the validation rules of it's associated project/language, and add the validation messages to the database.
 
-#### `quiet` flag (upcoming feature)
+#### `quiet` flag (in future releases)
 
 This flag will stop the import command from printing continuous info on the amount of entries loaded (which may clog your log files). Committed to master as of 2017-08-18.
 
