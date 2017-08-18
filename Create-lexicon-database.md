@@ -58,7 +58,7 @@ Follow the instructions here if you want to import the lexicon files from the co
     pronlex$ cd lexserver
     lexserver$ go run *.go
 
-The startup script will run some init tests in a separate test server, before starting the standard server
+In future releases (commited to master as of 2017-08-18), the server should be started using `sh start_server.sh`. The startup script will run some init tests in a separate test server, before starting the standard server
 
 ## IV. [Import lexicon files (via browser)](https://github.com/stts-se/lexdata/wiki/Import-lexicon-files-(via-browser))
 
