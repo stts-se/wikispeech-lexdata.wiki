@@ -41,7 +41,7 @@
 
 6. Prepare symbol sets and symbol set mappers/converters
     
-     `$ cd $GOPATH/src/github.com/stts-se/pronlex/lexserver`  
+     `$ cd $GOPATH/src/github.com/stts-se/pronlex/lexserver`
      `lexserver$ mkdir symbol_set_file_area`  
      `lexserver$ cp ~/gitrepos/lexdata/*/*/*.sym symbol_set_file_area`   
      `lexserver$ cp ~/gitrepos/lexdata/mappers.txt symbol_set_file_area`  
@@ -58,9 +58,7 @@ Follow the instructions here if you want to import the lexicon files from the co
     pronlex$ cd lexserver
     lexserver$ go run *.go
 
-In future releases (commited to master as of 2017-08-18), the server should be started using the following command:  
-`sh start_server.sh`.   
-The startup script will run some init tests in a separate test server, before starting the standard server
+In future releases (commited to master as of 2017-08-18), the server should be started using this script: `sh start_server.sh`. The startup script will run some init tests in a separate test server, before starting the standard server.
 
 ## IV. [Import lexicon files (via browser)](https://github.com/stts-se/lexdata/wiki/Import-lexicon-files-(via-browser))
 
