@@ -55,8 +55,8 @@ Follow the instructions here if you want to import the lexicon files from the co
 
 ## III. Start the lexicon server
 
-    pronlex$ cd lexserver
-    lexserver$ go run *.go
+`pronlex$ cd lexserver`   
+`lexserver$ go run *.go`
 
 In future releases (commited to master as of 2017-08-18), the server should be started using this script: `sh start_server.sh`. The startup script will run some init tests in a separate test server, before starting the standard server.
 
