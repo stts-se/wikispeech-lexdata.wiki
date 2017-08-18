@@ -61,7 +61,7 @@ Follow the instructions here if you want to import the lexicon files from the co
 ### IIIb. Future releases (commited to master as of 2017-08-18)
 In future releases, the server should be started using this script: `sh start_server.sh`. The startup script will run some init tests in a separate test server, before starting the standard server.
 
-When the standard (non-testing) server is started, it always creates a demo database, containing a few simple entries for demo and testing purpose. The server can thus be started and tested even if you haven't loaded the lexicon data provided on this site.
+When the standard (non-testing) server is started, it always creates a demo database and lexicon, containing a few simple entries for demo and testing purposes. The server can thus be started and tested even if you haven't imported the lexicon data provided on this site.
 
 ## IV. [Import lexicon files (via browser)](https://github.com/stts-se/lexdata/wiki/Import-lexicon-files-(via-browser))
 
