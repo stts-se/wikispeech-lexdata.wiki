@@ -42,10 +42,10 @@
 6. Prepare symbol sets and symbol set mappers/converters
     
      `$ cd $GOPATH/src/github.com/stts-se/pronlex/lexserver`
-     `lexserver$ mkdir symbol_set_file_area`  
-     `lexserver$ cp ~/gitrepos/lexdata/*/*/*.sym symbol_set_file_area`   
-     `lexserver$ cp ~/gitrepos/lexdata/mappers.txt symbol_set_file_area`  
-     `lexserver$ cp ~/gitrepos/lexdata/converters/*.cnv symbol_set_file_area`  
+     `lexserver$ mkdir symbol_sets`  
+     `lexserver$ cp ~/gitrepos/lexdata/*/*/*.sym symbol_sets`   
+     `lexserver$ cp ~/gitrepos/lexdata/mappers.txt symbol_sets`  
+     `lexserver$ cp ~/gitrepos/lexdata/converters/*.cnv symbol_sets`  
 
 The last command is optional, it copies pre-defined mapper definitions and tests.
 
