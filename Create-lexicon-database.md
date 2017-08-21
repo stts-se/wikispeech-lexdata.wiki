@@ -54,12 +54,11 @@ The last command is optional, it copies pre-defined mapper definitions and tests
 Follow the instructions here if you want to import the lexicon files from the command line.
 
 ## III. Start the lexicon server
+The server should be started using this script
 
-`pronlex$ cd lexserver`   
-`lexserver$ go run *.go`
+`sh start_server.sh`
 
-### IIIb. Future releases (commited to master as of 2017-08-18)
-In future releases, the server should be started using this script: `sh start_server.sh`. The startup script will run some init tests in a separate test server, before starting the standard server.
+The startup script will run some init tests in a separate test server, before starting the standard server.
 
 When the standard (non-testing) server is started, it always creates a demo database and lexicon, containing a few simple entries for demo and testing purposes. The server can thus be started and tested even if you haven't imported the lexicon data provided on this site.
 
