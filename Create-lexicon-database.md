@@ -11,7 +11,7 @@
      1. Install `go` following the instructions here: https://golang.org/dl/ (1.8 or higher)
 
      2. Set your `$GOPATH` (we suggest `~/go`). Make sure the go binaries are in your `$PATH`.  
-        If you're on Linux, add `export PATH=$PATH:/usr/local/go/bin` to your `.bashrc` file.  
+        If you're on Linux, add `export PATH=$PATH:/usr/local/go/bin:GOPATH/bin` to your `.bashrc` file.  
         (if you installed `go` here: `/usr/local/go`)
 
      3. Install [Sqlite3](https://www.sqlite.org/)
