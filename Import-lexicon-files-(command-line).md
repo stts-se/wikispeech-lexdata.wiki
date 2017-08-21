@@ -61,4 +61,4 @@ This flag will stop the import command from printing continuous info on the amou
 
 ***
 
-Prerequirements: https://github.com/stts-se/lexdata/wiki/Create-lexicon-database
+Prerequirements: https://github.com/stts-se/lexdata/wiki/Lexserver-setup-for-developers
