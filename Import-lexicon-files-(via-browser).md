@@ -27,4 +27,4 @@ Lexicon file:~/gitrepos/lexdata/en-us/cmudict/cmudict-0.7b-ws.utf8
 
 ***
 
-Prerequirements: https://github.com/stts-se/lexdata/wiki/Create-lexicon-database
+Prerequirements: https://github.com/stts-se/lexdata/wiki/Lexserver-setup-for-developers
