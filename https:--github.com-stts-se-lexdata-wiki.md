@@ -1,5 +1,3 @@
-# Steps taken to generate lexicon resources in this repository
-
 ## Lexicon data for Wikispeech
 
 Steps taken to generate lexicon resources in this repository.
