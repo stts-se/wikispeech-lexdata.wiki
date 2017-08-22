@@ -85,3 +85,7 @@ http://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-23&lang=nb
 
 Update 2017-02-17: new line format   
 Update 2017-05-29: small update (changed stress placement)
+
+---
+
+Dependency: https://github.com/stts-se/pronlex
