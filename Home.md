@@ -1,4 +1,6 @@
-# Lexicon data for Wikispeech
+# Steps taken to generate lexicon resources in this repository
+
+## Lexicon data for Wikispeech
 
 Steps taken to generate lexicon resources in this repository.
 
@@ -6,7 +8,7 @@ All lexicon resources here are based on publicly available resources.
 
 N.B. Update 2017-02-17: new line format! If you update the pronlex git, you also need to download the new lexicon files from here and generate a new pronlex db.
 
-## CMU dict
+### CMU dict
 US English lexicon downloaded 2016-09-23
 
 http://www.speech.cs.cmu.edu/cgi-bin/cmudict
@@ -28,7 +30,7 @@ Update 2017-05-11: updated filter for stress placement, and added syllable bound
 
 N.B.! The g2p file above is found in the new git repos rb2gp: https://github.com/stts-se/rbg2p/blob/master/server/g2p_files/enu_cmu_syll.g2p
 
-## NST Swedish
+### NST Swedish
 NST Swedish pronunciation lexicon downloaded 2016-08-23
 
 http://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-22&lang=nb
@@ -58,7 +60,7 @@ Update 2017-02-17: new line format
 Update 2017-05-29: small update (moved one instance of secondary stress)
 
 
-## NST Norwegian Bokmål
+### NST Norwegian Bokmål
 NST Norwegian Bokmål pronunciation lexicon downloaded 2016-08-25
 
 http://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-23&lang=nb
