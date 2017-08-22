@@ -1,1 +1,0 @@
-Page moved: https://github.com/stts-se/pronlex/blob/master/install/DEVELOPER.md
