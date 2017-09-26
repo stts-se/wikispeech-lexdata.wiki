@@ -56,7 +56,7 @@ http://www.nb.no/sprakbanken/show?serial=oai%3Anb.no%3Asbr-22&lang=nb
 Update 2016-10-28: added r-colored vowels   
 Update 2017-02-17: new line format   
 Update 2017-05-29: small update (moved one instance of secondary stress)
-
+Update 2017-09-26: removed some roman numerals ("C" transcribed like "100", "VI" as "6", etc)
 
 ### NST Norwegian Bokmål
 NST Norwegian Bokmål pronunciation lexicon downloaded 2016-08-25
